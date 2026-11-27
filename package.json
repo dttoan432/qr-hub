@@ -1,0 +1,17 @@
+{
+  "name": "qr-hub",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Full-stack Vietnamese bank & e-wallet transfer QR directory with offline QR/OCR auto-extraction and Docker packaging.",
+  "scripts": {
+    "install:all": "npm --prefix frontend install && npm --prefix server install",
+    "build": "npm --prefix frontend run build",
+    "typecheck": "npm --prefix frontend run typecheck",
+    "start": "node server/src/index.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test:api": "node --test tests/api.test.mjs",
+    "test:e2e": "node tests/browser.cjs",
+    "test": "npm run test:api && npm run test:e2e"
+  }
+}

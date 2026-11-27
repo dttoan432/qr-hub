@@ -1,0 +1,9 @@
+.idea
+.local-data/
+.swarm/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+server/node_modules/
+*.log
+.DS_Store

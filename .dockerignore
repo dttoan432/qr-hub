@@ -1,0 +1,17 @@
+.git
+.gitignore
+.idea
+.impeccable
+.swarm
+.local-data
+/package.json
+/package-lock.json
+node_modules
+frontend/node_modules
+frontend/dist
+server/node_modules
+tests
+*.log
+.DS_Store
+.env
+.env.*

@@ -1,0 +1,106 @@
+[
+  {
+    "type": "personal",
+    "bank": "Vietcombank",
+    "owner": "Nguyễn Viết Thanh",
+    "accountNumber": "0901000136583",
+    "qrImage": "images/9f3b2437-6d38-46f4-b35e-a8e224daa140 - Copy.jpg",
+    "id": "qr-f18f12a84bc0"
+  },
+  {
+    "type": "personal",
+    "bank": "ACB",
+    "owner": "Nguyễn Hữu Bình",
+    "accountNumber": "40251517",
+    "qrImage": "images/FE6375F8-D726-4552-AD04-9E8B9B5EE090.jpg",
+    "id": "qr-20260bf8f58d"
+  },
+  {
+    "type": "personal",
+    "bank": "MB Bank",
+    "owner": "Nguyễn Thị Phương Thảo",
+    "accountNumber": "0378510248",
+    "qrImage": "images/image_2026_6_18.png",
+    "id": "qr-c729cdb9a265"
+  },
+  {
+    "type": "personal",
+    "bank": "Techcombank",
+    "owner": "Bùi Ngọc Lâm",
+    "accountNumber": "3590 9519 99",
+    "qrImage": "images/IMG_1092.PNG",
+    "id": "qr-5a2e52933c02"
+  },
+  {
+    "type": "personal",
+    "bank": "Techcombank",
+    "owner": "Nguyễn Kim Bằng",
+    "accountNumber": "1903 9199 9870 24",
+    "qrImage": "images/IMG_1328.JPG",
+    "id": "qr-89adbabc6033"
+  },
+  {
+    "type": "personal",
+    "bank": "VPBank",
+    "owner": "Hoàng Công Tiến",
+    "accountNumber": "38124102003",
+    "qrImage": "images/IMG_2367.JPG",
+    "id": "qr-36d472dca071"
+  },
+  {
+    "type": "personal",
+    "bank": "Techcombank",
+    "owner": "Lương Anh Tú",
+    "accountNumber": "9519 4120 01",
+    "qrImage": "images/IMG_3095 - Copy.JPG",
+    "id": "qr-6f70bd454c44"
+  },
+  {
+    "type": "personal",
+    "bank": "Vietcombank",
+    "owner": "Nguyễn Văn Phúc",
+    "accountNumber": "1049170702",
+    "qrImage": "images/IMG_4237.JPG",
+    "id": "qr-75cd3e93171d"
+  },
+  {
+    "type": "personal",
+    "bank": "TPBank",
+    "owner": "Nguyễn Ngọc Trần Tiến",
+    "accountNumber": "02548687101",
+    "qrImage": "images/IMG_4447.JPG",
+    "id": "qr-b0d94a5d2ca4"
+  },
+  {
+    "type": "personal",
+    "bank": "Techcombank",
+    "owner": "Phạm Thanh Quân",
+    "accountNumber": "1903 5113 1710 13",
+    "qrImage": "images/IMG_7128 - Copy.PNG",
+    "id": "qr-7e1f5d6ce582"
+  },
+  {
+    "type": "personal",
+    "bank": "Techcombank",
+    "owner": "Vũ Mạnh Đức",
+    "accountNumber": "1699 1111 11",
+    "qrImage": "images/IMG_9835.JPG",
+    "id": "qr-36167923f2e1"
+  },
+  {
+    "type": "personal",
+    "bank": "VietinBank",
+    "owner": "Đỗ Tiến Toàn",
+    "accountNumber": "108865432000",
+    "qrImage": "images/IPAY_1782116942059_share.jpg",
+    "id": "qr-43c3c0f256b9"
+  },
+  {
+    "type": "group",
+    "bank": "Momo",
+    "owner": "Ăn vặt - Team 2",
+    "accountNumber": "PSG2614812200000007",
+    "qrImage": "images/Photo_26-06-18-13-21-44.393.jpg",
+    "id": "qr-38a56a43b53f"
+  }
+]
